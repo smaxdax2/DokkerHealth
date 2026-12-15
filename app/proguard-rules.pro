@@ -1,0 +1,1 @@
+# DokkerHealth ProGuard rules
